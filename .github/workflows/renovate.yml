@@ -1,8 +1,8 @@
 # SPDX-License-Identifier: GPL-3.0-only
 #
-# This file is part of the ferret-linux/.github repo:
-#    https://github.com/ferret-linux/.github
-# Copyright (C) 2026 Ferret Linux contributors
+# This file is part of the reynard-linux/.github repo:
+#    https://github.com/reynard-linux/.github
+# Copyright (C) 2026 Reynard Linux contributors
 
 name: Renovate
 
